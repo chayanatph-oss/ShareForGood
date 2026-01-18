@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <!-- ===== Meta / Basic Page Info ===== -->
+    <head>
+    <meta charset="UTF-8">
+    <title>ShareForGood</title>
+
+    <link rel="icon" type="image/png" href="logoSFG.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+    <!-- ===== Google Font ===== -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ===== Main CSS ===== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================================================
+         HEADER : โลโก้ + เมนูนำทาง
+    ================================================== -->
+    <header class="header-container">
+
+    <!-- ===== Top Navigation Bar ===== -->
+    <div class="top-nav">
+
+        <!-- โลโก้เว็บไซต์ -->
+        <div class="logo">
+            <img id="site-logo" src="logoSFG.png" alt="ShareForGood logo"
+            onerror="this.onerror=null;this.src='logo-placeholder.svg';">
+            <span class="site-name">ShareForGood</span>
+        </div>
+
+        <!-- เมนูหลัก -->
+        <nav class="main-menu">
+            <ul>
+                <li><a href="#">หน้าแรก</a></li>
+                <li><a href="#projects">โครงการบริจาค/มูลนิธิ</a></li>
+                <li><a href="#login">เข้าสู่ระบบ/สมัครสมาชิก</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+<!-- ===== Secondary Navigation / Category Menu ===== -->
+<nav class="category-nav">
+    <div class="category-inner">
+
+    <ul class="category-menu">
+        <li class="category-item">
+            <a href="#" class="category-link">โครงการสัตว์</a>
+            <div class="dropdown">
+                <a href="#">ช่วยสัตว์จรจัด</a>
+                <a href="#">รักษาพยาบาลสัตว์</a>
+                <a href="#">หาบ้านให้น้องหมาแมว</a>
+            </div>
+        </li>
+
+        <li class="category-item">
+            <a href="#" class="category-link">ผู้สูงอายุ</a>
+            <div class="dropdown">
+                <a href="#">อาหารและของใช้จำเป็น</a>
+                <a href="#">ดูแลสุขภาพผู้สูงอายุ</a>
+            </div>
+        </li>
+
+        <li class="category-item">
+            <a href="#"class="category-link">คนไร้บ้าน</a>
+            <div class="dropdown">
+                <a href="#">แจกอาหาร</a>
+                <a href="#">ที่พักชั่วคราว</a>
+            </div>
+        </li>
+
+        <li class="category-item">
+            <a href="#"class="category-link">เพื่อการศึกษา</a>
+            <div class="dropdown">
+                <a href="#">ทุนการศึกษา</a>
+                <a href="#">อุปกรณ์การเรียน</a>
+                <a href="#">พัฒนาเด็กและเยาวชน</a>
+            </div>
+        </li>
+    </ul>
+    <!-- ช่องค้นหา -->
+    <form class="search-box">
+            <input type="text" placeholder="ค้นหาโครงการ...">
+            <button type="submit" class="search-btn">
+    <svg class="search-icon" viewBox="0 0 640 640">
+        <path fill="currentColor" d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"/>
+    </svg>
+</button>
+    </form>
+</nav>
+
+
+    <!-- ==================================================
+         HERO SECTION : ส่วนเปิดหน้าเว็บ (ข้อความใหญ่ + ปุ่ม)
+    ================================================== -->
+    <section class="hero">
+        <div class="hero-inner">
+
+            <!-- ข้อความฝั่งซ้าย -->
+            <div class="hero-text">
+                <h1>
+                    ร่วมแบ่งปันสิ่งดีๆ<br>
+                    <span class="accent">เพื่อคนและสัตว์</span>
+                </h1>
+
+                <p class="lead">
+                    สนับสนุนโครงการพัฒนาเยาวชนและช่วยเหลือสัตว์ที่ขาดโอกาส
+                    ผ่านการบริจาคอย่างโปร่งใส
+                </p>
+
+                <!-- ปุ่ม Call to Action -->
+                <div class="hero-ctas">
+                    <a href="#donate" class="btn btn-primary">บริจาคตอนนี้</a>
+                    <a href="#projects" class="btn btn-outline">ดูโครงการ</a>
+                </div>
+            </div>
+
+            <!-- ภาพ / Illustration ฝั่งขวา -->
+            <div class="hero-visual" aria-hidden="true">
+                <!-- SVG ภาพตกแต่ง -->
+                <svg width="360" height="260" viewBox="0 0 360 260"
+                     xmlns="http://www.w3.org/2000/svg" role="img">
+                    <rect width="100%" height="100%" fill="#f3f6fb" rx="12"/>
+                    <g fill="#142b6f">
+                        <circle cx="60" cy="80" r="26" fill="#ffd601"/>
+                        <rect x="120" y="40" width="140" height="120" rx="8"/>
+                        <path d="M40 200c30-40 80-60 140-40s100 60 120 80H40z"
+                              fill="#1f3c88"/>
+                    </g>
+                </svg>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================================================
+         MAIN CONTENT
+    ================================================== -->
+    <main>
+
+        <!-- ===== PROJECTS SECTION : โครงการต่าง ๆ ===== -->
+        <section id="projects" class="projects">
+            <div class="wrap">
+
+                <!-- หัวข้อ Section -->
+                <h2 class="section-title">โครงการของเรา</h2>
+                <p class="section-sub">
+                    สนับสนุนด้านการศึกษา สุขภาพ และสวัสดิภาพสัตว์
+                </p>
+
+                <!-- กล่องการ์ดโครงการ -->
+                <div class="cards">
+
+                    <!-- การ์ดที่ 1 -->
+                    <article class="card">
+                        <h3>ทุนการศึกษา</h3>
+                        <p>ให้ทุนแก่เยาวชนที่มีศักยภาพแต่ขาดแคลนทรัพยากรทางการศึกษา</p>
+                        <a class="card-link" href="#">ดูรายละเอียด</a>
+                    </article>
+
+                    <!-- การ์ดที่ 2 -->
+                    <article class="card">
+                        <h3>พัฒนาทักษะอาชีพ</h3>
+                        <p>หลักสูตรฝึกอาชีพเพื่อเพิ่มโอกาสทำงานและสร้างรายได้</p>
+                        <a class="card-link" href="#">ดูรายละเอียด</a>
+                    </article>
+
+                    <!-- การ์ดที่ 3 -->
+                    <article class="card">
+                        <h3>ช่วยเหลือสัตว์</h3>
+                        <p>โครงการช่วยรักษาและหาบ้านให้สัตว์จรจัด</p>
+                        <a class="card-link" href="#">ดูรายละเอียด</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DONATE SECTION : ข้อมูลการบริจาค ===== -->
+        <section id="donate" class="donate">
+            <div class="wrap donate-grid">
+
+                <!-- ข้อมูลบัญชี -->
+                <div class="donate-info">
+                    <h2>บริจาคผ่านบัญชีธนาคาร</h2>
+                    <p><strong>ชื่อบัญชี:</strong> โครงการ ShareForGood เพื่อสังคม</p>
+                    <p><strong>ธนาคาร:</strong> กสิกรไทย 095-2-XXXXX-7</p>
+                    <p>กรุณาแจ้งหลักฐานการโอนทางหน้า "แจ้งหลักฐานการโอน"</p>
+                    <a class="btn btn-primary" href="#">แจ้งการโอน</a>
+                </div>
+
+                <!-- QR Code -->
+                <div class="donate-qr">
+                    <div class="qr-placeholder">QR Code</div>
+                    <p class="qr-caption">
+                        สแกนเพื่อบริจาคอย่างรวดเร็ว (e-wallet)
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================================================
+         FOOTER : ข้อมูลติดต่อ + ลิงก์
+    ================================================== -->
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+
+            <!-- ติดต่อเรา -->
+            <div>
+                <h4>ติดต่อเรา</h4>
+                <p>อีเมล: contact@shareforgood.example</p>
+                <p>โทร: 02-123-4567</p>
+            </div>
+
+            <!-- ลิงก์ที่เกี่ยวข้อง -->
+            <div>
+                <h4>ลิงก์ที่เกี่ยวข้อง</h4>
+                <ul>
+                    <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+                    <li><a href="#">คำถามที่พบบ่อย</a></li>
+                </ul>
+            </div>
+
+            <!-- โซเชียล -->
+            <div>
+                <h4>สื่อสังคม</h4>
+                <p>Facebook / Instagram / Twitter</p>
+            </div>
+
+        </div>
+
+        <!-- ลิขสิทธิ์ -->
+        <div class="copyright">
+            © 2026 ShareForGood
+        </div>
+    </footer>
+<script>
+document.querySelectorAll('.category-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        item.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>
